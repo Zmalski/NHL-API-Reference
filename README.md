@@ -1199,16 +1199,17 @@ curl -X GET "https://api-web.nhle.com/v1/edge/team-skating-distance-detail/9/202
 
 - **Endpoint**: `/v1/edge/team-skating-speed-top-10/{position}/{sort-by}/{season}/{game-type}`; `v1/edge/team-skating-speed-top-10/{positions}/{sort-by}/now`
 - **Method**: GET
-- **Description**: Retrieve team-based ranking for NHL Edge data - **TODO** 
+- **Description**: Retrieve team-based ranking for NHL Edge data
 - **Parameters**:
-  - `position` (str) - 
+  - `position` (str) -
     - 'all' - Forwards and Defense
     - 'F' - Forwards
     - 'D' - Defense
-  - `sort-by` (str) - String - **TODO** 
+  - `sort-by` (str) - String
     - 'max' - Max skating speed
-    - 'unknown' - 22 mph+ bursts
-    - 'unknown' - 20 mph+ bursts
+    - 'over-22' - 22 mph+ bursts
+    - '20-22' - 20-22 mph bursts
+    - '18-20' - 18-20 mph bursts
   - `season` (int) - Season in YYYYYYYY format
   - `game-type` (int) - 2 for regular season, 3 for postseason
 - **Response**: JSON format
@@ -1216,7 +1217,7 @@ curl -X GET "https://api-web.nhle.com/v1/edge/team-skating-distance-detail/9/202
 ###### Example using cURL:
 
 ```bash
-curl -X GET "https://api-web.nhle.com/v1/edge/team-skating-speed-top-10/F/max/20242025/2"
+curl -X GET "https://api-web.nhle.com/v1/edge/team-skating-speed-top-10/F/20-22/now"
 ```
 
 #### Team Skating Speed - Detail
@@ -1471,16 +1472,17 @@ curl -X GET "https://api-web.nhle.com/v1/edge/skater-skating-distance-detail/848
 
 - **Endpoint**: `/v1/edge/skater-speed-top-10/{positions}/{sort-by}/{season}/{game-type}`; `/v1/edge/skater-speed-top-10/{positions}/{sort-by}/now`
 - **Method**: GET
-- **Description**: Retrieve 10 fastest skaters based on the provided filters. 
+- **Description**: Retrieve 10 fastest skaters based on the provided filters.
 - **Parameters**:
-  - `position` (str) - 
+  - `position` (str) -
     - 'all' - Forwards and Defense
     - 'F' - Forwards
     - 'D' - Defense
-  - `sort-by` (str) - String - **TODO** 
+  - `sort-by` (str) - String
     - 'max' - Max skating speed
-    - 'unknown' - 22 mph+ bursts
-    - 'unknown' - 20 mph+ bursts
+    - 'over-22' - 22 mph+ bursts
+    - '20-22' - 20-22 mph bursts
+    - '18-20' - 18-20 mph bursts
   - `season` (int) - Season in YYYYYYYY format
   - `game-type` (int) - 2 for regular season, 3 for postseason
 - **Response**: JSON format
@@ -1488,7 +1490,7 @@ curl -X GET "https://api-web.nhle.com/v1/edge/skater-skating-distance-detail/848
 ###### Example using cURL:
 
 ```bash
-curl -X GET "https://api-web.nhle.com/v1/edge/skater-speed-top-10/F/max/20242025/2"
+curl -X GET "https://api-web.nhle.com/v1/edge/skater-speed-top-10/F/over-22/now"
 ```
 
 #### Skater Skating Speed - Detail
