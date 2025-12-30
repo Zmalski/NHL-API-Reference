@@ -97,47 +97,48 @@ Please note that there appears to be *two* primary sources for official NHL APIs
       2. [Get WSC Play By Play](#get-wsc-play-by-play)
    5. [OpenAPI Specification](#openapi-specification)
       1. [Get OpenAPI Specification](#get-openapi-specification)
-10. [NHL Edge Data](#NHL Edge Data)
-    1. [Team Data](#Team Data)
-       1. [Team Details](#Team Details)
-       2. [Team Landing](#Team Landing)
-       3. [Team Comparison](#Team Comparison)
-       4. [Team Skating Distance - Top 10](#Team Skating Distance - Top 10)
-       5. [Team Skating Distance - Detail](#Team Skating Distance - Detail)
-       6. [Team Skating Speed - Top 10](#Team Skating Speed - Top 10)
-       7. [Team Skating Speed - Detail](#Team Skating Speed - Detail)
-       8. [Team Zone Time - Top 10](#Team Zone Time - Top 10)
-       9. [Team Zone Time - Details](#Team Zone Time - Details)
-       10. [Team Shot Speed - Top 10](#Team Shot Speed - Top 10)
-       11. [Team Shot Speed - Detail](#Team Shot Speed - Detail)
-       12. [Team Shot Location - Top 10](#Team Shot Location - Top 10)
-       13. [Team Shot Location - Detail](#Team Shot Location - Detail)
-    2. [Skater Data](#Skater Data)
-       1. [Skater Detail](#Skater Detail)
-       2. [Skater Landing](#Skater Landing)
-       3. [Skater Comparison](#Skater Comparison)
-       4. [Skater Distance - Top 10](#Skater Distance - Top 10)
-       5. [Skater Distance - Detail](#Skater Distance - Detail)
-       6. [Skater Speed - Top 10](#Skater Speed - Top 10)
-       7. [Skater Speed - Detail](#Skater Speed - Detail)
-       8. [Skater Zone Time - Top 10](#Skater Zone Time - Top 10)
-       9. [Skater Zone Time - Detail](#Skater Zone Time - Detail)
-       10. [Skater Shot Speed - Top 10](#Skater Shot Speed - Top 10)
-       11. [Skater Shot Speed - Detail](#Skater Shot Speed - Detail)
-       12. [Skater Shot Location - Top 10](#Skater Shot Location - Top 10)
-       13. [Skater Shot Location - Detail](#Skater Shot Location - Detail)
-       14. [CAT - Skater Detail](#CAT - Skater Detail)
-    3. [Goalie Data](#Goalie Data)
-       1. [Goalie Detail](#Goalie Detail)
-       2. [Goalie Landing](#Goalie Landing)
-       3. [Goalie Comparison](#Goalie Comparison)
-       4. [Goalie 5v5 - Top 10](#Goalie 5v5 - Top 10)
-       5. [Goalie 5v5 - Detail](#Goalie 5v5 - Detail)
-       6. [Goalie Shot Location - Top 10](#Goalie Shot Location - Top 10)
-       7. [Goalie Shot Location - Detail](#Goalie Shot Location - Detail)
-       8. [Goalie Save Percentage - Top 10](#Goalie Save Percentage - Top 10)
-       9. [Goalie Save Percentage - Detail](#Goalie Save Percentage - Detail)
-       10. [CAT - Goalie Detail](#CAT - Goalie Detail)
+10. [NHL Edge Data](#nhl-edge-data)
+    1. [Team Data](#team-data)
+       1. [Team Details](#team-details)
+       2. [Team Landing](#team-landing)
+       3. [Team Comparison](#team-comparison)
+       4. [Team Skating Distance - Top 10](#team-skating-distance---top-10)
+       5. [Team Skating Distance - Detail](#team-skating-distance---detail)
+       6. [Team Skating Speed - Top 10](#team-skating-speed---top-10)
+       7. [Team Skating Speed - Detail](#team-skating-speed---detail)
+       8. [Team Zone Time - Top 10](#team-zone-time---top-10)
+       9. [Team Zone Time - Details](#team-zone-time---details)
+       10. [Team Shot Speed - Top 10](#team-shot-speed---top-10)
+       11. [Team Shot Speed - Detail](#team-shot-speed---detail)
+       12. [Team Shot Location - Top 10](#team-shot-location---top-10)
+       13. [Team Shot Location - Detail](#team-shot-location---detail)
+    2. [Skater Data](#skater-data)
+       1. [Skater Detail](#skater-detail)
+       2. [Skater Landing](#skater-landing)
+       3. [Skater Comparison](#skater-comparison)
+       4. [Skater Distance - Top 10](#skater-distance---top-10)
+       5. [Skater Distance - Detail](#skater-distance---detail)
+       6. [Skater Speed - Top 10](#skater-speed---top-10)
+       7. [Skater Speed - Detail](#skater-speed---detail)
+       8. [Skater Zone Time - Top 10](#skater-zone-time---top-10)
+       9. [Skater Zone Time - Detail](#skater-zone-time---detail)
+       10. [Skater Shot Speed - Top 10](#skater-shot-speed---top-10)
+       11. [Skater Shot Speed - Detail](#skater-shot-speed---detail)
+       12. [Skater Shot Location - Top 10](#skater-shot-location---top-10)
+       13. [Skater Shot Location - Detail](#skater-shot-location---detail)
+       14. [CAT - Skater Detail](#cat---skater-detail)
+    3. [Goalie Data](#goalie-data)
+       1. [Goalie Detail](#goalie-detail)
+       2. [Goalie Landing](#goalie-landing)
+       3. [Goalie Comparison](#goalie-comparison)
+       4. [Goalie 5v5 - Top 10](#goalie-5v5---top-10)
+       5. [Goalie 5v5 - Detail](#goalie-5v5---detail)
+       6. [Goalie Shot Location - Top 10](#goalie-shot-location---top-10)
+       7. [Goalie Shot Location - Detail](#goalie-shot-location---detail)
+       8. [Goalie Save Percentage - Top 10](#goalie-save-percentage---top-10)
+       9. [Goalie Save Percentage - Detail](#goalie-save-percentage---detail)
+       10. [CAT - Goalie Detail](#cat---goalie-detail)
+
 ---
 ### [api.nhle.com/stats/rest](#nhl-stats-api-documentation)
 1. [Base URL](#base-url-1)
@@ -1450,7 +1451,7 @@ curl -X GET "https://api-web.nhle.com/v1/edge/skater-comparison/8482116/20242025
 curl -X GET "https://api-web.nhle.com/v1/edge/skater-distance-top-10/D/all/total/20242025/2"
 ```
 
-#### Skater Skating Distance - Detail
+#### Skater Distance - Detail
 
 - **Endpoint**: `/v1/edge/skater-skating-distance-detail/{player-id}/{season}/{game-type}`; `/v1/edge/skater-skating-distance-detail/{player-id}/now`
 - **Method**: GET
@@ -1491,7 +1492,7 @@ curl -X GET "https://api-web.nhle.com/v1/edge/skater-skating-distance-detail/848
 curl -X GET "https://api-web.nhle.com/v1/edge/skater-speed-top-10/F/max/20242025/2"
 ```
 
-#### Skater Skating Speed - Detail
+#### Skater Speed - Detail
 
 - **Endpoint**: `/v1/edge/skater-skating-speed-detail/{player-id}/{season}/{game-type}`; `/v1/edge/skater-skating-speed-detail/{player-id}/now`
 - **Method**: GET
